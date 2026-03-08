@@ -1,0 +1,175 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    background-color: black;
+    cursor: auto;
+    color: aliceblue;
+}
+
+.search{
+    margin: 10px;
+    padding: 15px;
+    height: 30%;
+    width: 97%;
+    background-color: black;
+    color: aliceblue;
+    border-color: rgb(78, 68, 68);
+    border-width: 1px;
+    border-style:solid;
+}
+h2,ul,li,h3{
+    display: inline;
+}
+h2{
+    color: rgb(183, 6, 6);
+}
+li{
+    padding: 10px;
+    margin-left: 50px;
+    color: azure;
+    border-radius: 20px;
+    
+}
+li:hover{
+    background-color: azure;
+    color:rgb(78, 68, 68) ;
+    cursor: pointer;
+}
+input{
+    display: inline;width: 30%;
+    
+    border: none;
+    border-radius: 30px;
+    margin-left: 60px;
+    padding: 10px;
+    background-color:rgb(78, 68, 68) ;
+    color: aliceblue;
+
+}
+h3{
+    margin-left: 240px;
+}
+h2.one{
+padding: 10px;
+margin-left: 30px;
+border-color: rgb(70, 60, 60);
+    border-width: 2px;
+    border-style:solid;
+    border-radius: 30px;
+}
+.main{
+    width:100%;
+    position: relative;
+    
+    
+}
+
+.first{
+    position: relative;
+    width: 90%;
+}
+
+.first img{
+    margin: 10px;
+    padding: 20px;
+    height: 400px;
+    width: 80%;
+    border-radius: 80px;
+    display: inline;
+}
+button.one{
+    position: absolute;
+    bottom: 65px;
+    right: 30%;
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 16px;
+    cursor: pointer;
+    
+
+}
+button.tow{
+    position: absolute;
+    bottom: 65px;
+    right: 25%;
+    padding: 10px 24px;
+    
+background-color: red;
+    color: aliceblue;
+   border: none;
+   border-radius: 40px;
+    cursor: pointer;
+}
+.first p{
+    position: absolute;
+    bottom: 10px;
+    right: 55%;
+    color: aliceblue;
+}
+
+.second{
+    position: relative;
+    width: 90%;
+    display: flex;
+}
+.second p{
+    position: absolute;
+    margin: 10px;
+    margin-left: 40px;
+    font-size: 30px;
+    border: none;
+    
+}
+p.one{
+    position: absolute;
+    
+    font-size: 20px;
+    right: -90px;
+}
+.second img{
+    display: flex;
+    height: 200px;
+    width: 185px;
+    flex-wrap: wrap;
+    flex-direction: row;
+    
+    margin-top: 70px;
+    margin-left: 32px;
+    border-radius: 20px;
+}
+
+.right{
+   position: fixed;
+   top:130px;
+   right: 50px;
+    }
+    p.gen{
+position: absolute;
+right: 250px;
+    }
+    p.more{
+        position: absolute;
+        right: 50px;
+    }
+    .list{
+        position: absolute;
+        top:40px;
+        right: 60px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        max-width: 300px;
+
+    }
+    .list button{
+        background: #e5e5e5;
+        border: none;
+        padding: 10px 14px;
+        border-radius: 20px;
+        cursor: pointer;
+        color: black;
+    }
+    
+    
